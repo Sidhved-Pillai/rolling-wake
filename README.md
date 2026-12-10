@@ -1,6 +1,7 @@
 # Rolling daily wake-up
 
-Opens Rolling daily at 12:00 noon IST (06:30 UTC), clicks Streamlit's
+Opens Rolling daily at 12:00 noon IST (06:30 UTC), with backup attempts at
+12:10 PM and 12:20 PM IST (06:40 and 06:50 UTC), and clicks Streamlit's
 public wake-up button if needed, and checks that the access-code login form
 appears. It never signs in, receives credentials, or reads financial records.
 
